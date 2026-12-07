@@ -2,7 +2,7 @@ import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Agents moved the bottleneck to one senior who now reads every diff like a court transcript, and that senior is the roadmap.";
+  "AI agents moved the bottleneck to one senior who reads every diff like a court transcript, and that senior is now the roadmap.";
 
 function validate(text: string): string[] {
   const errors: string[] = [];
